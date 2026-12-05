@@ -23,7 +23,7 @@ Claude Code (CLAUDE.md'yi okur)
    → konuyu araştırır, rakamları doğrular
    → bu senaryoya özel motion design stili tasarlar
    → ön izleme gösterir  ✋ onay
-   → seslendirme (ElevenLabs) + animasyon (Remotion) + altyazı + müzik
+   → seslendirme (ElevenLabs) + animasyon (HTML/SVG + Playwright) + altyazı + müzik
    → kapak + YouTube/Instagram başlık, açıklama, etiketler
 ```
 
@@ -33,9 +33,10 @@ Claude Code (CLAUDE.md'yi okur)
 
 1. [Claude Code](https://claude.com/claude-code)'u kur. Masaüstü uygulamasında **Code** sekmesini de kullanabilirsin.
 2. Bir proje klasörü aç ve bu repodaki `CLAUDE.md`'yi klasörün köküne koy.
-3. Remotion skill'lerini ekle:
+3. Animasyon HTML/SVG sahnesi olarak yazılır ve Playwright ile kare kare çizilir. Python araçlarını kur:
    ```
-   npx skills add remotion-dev/skills
+   pip install playwright faster-whisper numpy scipy pillow
+   python -m playwright install chromium
    ```
 4. Seslendirme için bir [ElevenLabs](https://elevenlabs.io) anahtarı al. Anahtarı proje kökünde `.env` dosyasına yaz:
    ```

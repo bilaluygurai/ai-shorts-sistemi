@@ -26,7 +26,7 @@
   - **Görselleri az ve küçük oku:** ön izlemede `preview/style_board_small.jpg` + `preview/clip_sheet.jpg`; üretimde en fazla 1–2 kontak sayfası (`tools/sheet.py`, 10 kare); sadece sorunlu kareyi büyük oku. Düzeltmeden sonra sadece değişen kareleri yeniden render et.
   - **Araştırma:** en fazla ~5 arama; WebFetch sadece gerekirse. Bulguları hemen `SOURCES.md`'ye özetle.
   - **Kısa çıktı:** komutlar sadece sonuç satırını yazsın (`| tail -2`, `grep WER`); dosyaları baştan sona değil, gereken kısmı oku; değişiklikleri `Edit` ile yap, dosyayı yeniden yazma.
-  - Video bitince `get_usage` ile harcanan 5 saatlik pencere yüzdesini ölç ve "Her videoya başlamadan önce limit kontrolü" maddesindeki "%55–65" ölçüsünü güncelle.
+  - Video bitince `get_usage` ile harcanan 5 saatlik pencere yüzdesini ölç ve "Her videoya başlamadan önce limit kontrolü" maddesindeki "Ölçü" satırını (şu an %10–15) güncelle.
 - **Konsept her zaman resimle, asla metinle sorulmaz** (2026-12-01 kullanıcı isteği: "metin olarak söylersen anlayamıyorum"). Stil/konsept önerisini sohbette yazıyla anlatıp onay isteme; doğrudan ön izleme resmini (stil panosu + klip, §1.6) üret ve göster. Konsept reddedilirse yeni konsepti de yine resimle göster. Metindeki doğruluk düzeltmeleri (§2) yazıyla sorulabilir, ama ön izlemeyle aynı mesajda.
 - **Kullanıcıyla her zaman Türkçe konuş** (durum mesajları dahil).
 - Uzun işlerde ara ara kısa Türkçe durum bilgisi ver (ne bitti, ne sürüyor, bir sorun varsa ne).
